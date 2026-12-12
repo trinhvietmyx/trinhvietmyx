@@ -1,14 +1,12 @@
-## 👋 Chào bạn, mình là Trịnh Viết Mỹ
+## Trịnh Viết Mỹ
 
-### 👨‍💻 About Me
+### About Me
 
-💡 Chào bạn! Mình thích học lập trình bằng cách tự tay viết code, chạy thử và chỉnh dần những chỗ chưa ổn.
+Mình làm web, cả giao diện lẫn phần xử lý phía máy chủ. Mình thích bắt đầu với một bản nhỏ chạy được rồi chỉnh dần.
 
-💻 Mình quan tâm đến **phát triển web**, từ việc làm giao diện dễ dùng đến xử lý dữ liệu phía máy chủ.
+Mình cũng đang tìm hiểu cách dùng webcam để nhận diện cử chỉ tay và điều khiển máy tính.
 
-🌱 Mình cũng tìm hiểu **thị giác máy tính**, đặc biệt là cách nhận diện chuyển động và dùng cử chỉ để tương tác với phần mềm.
-
-### 🛠️ Tech Stack
+### Tech Stack
 
 <p>
   <a href="https://pixabay.com/gifs/pixel-art-pixel-retro-office-12601/" title="Pixel Art Retro by Avedeto on Pixabay"><img align="right" width="23%" src="https://cdn.pixabay.com/animation/2024/05/16/21/45/21-45-34-3_512.gif" alt="GIF Pixel Art Retro của Avedeto trên Pixabay"></a>
@@ -36,7 +34,7 @@
   <br clear="right">
 </p>
 
-### 🤝 Connect with Me
+### Connect with Me
 
 <p align="center">
   <a href="https://github.com/trinhvietmyx?tab=repositories"><img alt="Xem các repository trên GitHub" src="https://img.shields.io/badge/GitHub-Repositories-245FAB?style=flat-square&amp;logo=github&amp;logoColor=white"></a>
