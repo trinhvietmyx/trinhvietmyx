@@ -2,9 +2,13 @@
 
 ### 👨‍💻 About Me
 
-🍽️ Với [**Nhà hàng Ba Anh Em**](https://github.com/trinhvietmyx/ba-anh-em), mình xây hệ thống để khách đặt bàn và chọn món trước, còn nhân viên có thể xếp bàn và theo dõi phiếu bếp. Dự án dùng **React, Vite, FastAPI và PostgreSQL**.
+💡 Chào bạn! Mình thích học lập trình bằng cách tự tay làm dự án. Hai mảng mình đang tìm hiểu là phát triển web và thị giác máy tính.
 
-🖐️ Trong [**Hand Tracking**](https://github.com/trinhvietmyx/hand-tracking), mình dùng **Python, OpenCV, MediaPipe và LSTM** để nhận diện cử chỉ tay qua webcam và biến chúng thành thao tác chuyển slide hoặc cuộn trang.
+💻 Với [**Nhà hàng Ba Anh Em**](https://github.com/trinhvietmyx/ba-anh-em), mình dùng **React, Vite, FastAPI và PostgreSQL** để xây một hệ thống đặt bàn cho nhà hàng món Việt. Khách có thể chọn món trước, còn nhân viên có thể xếp bàn và theo dõi phiếu bếp.
+
+🌱 Trong [**Hand Tracking**](https://github.com/trinhvietmyx/hand-tracking), mình thử chuyển slide và cuộn trang bằng cử chỉ tay. Dự án dùng **Python, OpenCV, MediaPipe và LSTM** để nhận diện chuyển động bàn tay qua webcam.
+
+💬 Bạn có thể xem demo và hướng dẫn chạy từng dự án trong README của hai repo mình ghim bên dưới.
 
 <img align="right" width="34%" src="./assets/profile-portal.gif" alt="Ảnh động pixel art nhà thám hiểm mở cổng dịch chuyển xoáy sáng trong hầm ngục">
 
