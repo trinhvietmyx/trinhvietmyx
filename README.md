@@ -1,15 +1,15 @@
 ## Trịnh Viết Mỹ
 
-### About Me
+### <picture><img src="./assets/icons/user-round.svg" width="16" height="16" alt=""></picture> About Me
 
-Mình làm web, cả giao diện lẫn phần xử lý phía máy chủ. Mình thích bắt đầu với một bản nhỏ chạy được rồi chỉnh dần.
+I build web apps and work on both the frontend and backend. I like to get a small version working first and build on it from there.
 
-Mình cũng đang tìm hiểu cách dùng webcam để nhận diện cử chỉ tay và điều khiển máy tính.
+I'm also exploring webcam-based hand tracking as a way to control a computer with gestures.
 
-### Tech Stack
+### <picture><img src="./assets/icons/code-xml.svg" width="16" height="16" alt=""></picture> Tech Stack
 
 <p>
-  <a href="https://pixabay.com/gifs/pixel-art-pixel-retro-office-12601/" title="Pixel Art Retro by Avedeto on Pixabay"><img align="right" width="23%" src="https://cdn.pixabay.com/animation/2024/05/16/21/45/21-45-34-3_512.gif" alt="GIF Pixel Art Retro của Avedeto trên Pixabay"></a>
+  <a href="https://pixabay.com/gifs/pixel-art-pixel-retro-office-12601/" title="Pixel Art Retro by Avedeto on Pixabay"><img align="right" width="23%" src="https://cdn.pixabay.com/animation/2024/05/16/21/45/21-45-34-3_512.gif" alt="Pixel Art Retro GIF by Avedeto on Pixabay"></a>
   <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-245FAB?style=flat-square&amp;logo=typescript&amp;logoColor=white">
   <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-EDCD29?style=flat-square&amp;logo=javascript&amp;logoColor=171717">
   <img alt="HTML5" src="https://img.shields.io/badge/HTML5-B84423?style=flat-square&amp;logo=html5&amp;logoColor=white">
@@ -34,9 +34,9 @@ Mình cũng đang tìm hiểu cách dùng webcam để nhận diện cử chỉ 
   <br clear="right">
 </p>
 
-### Connect with Me
+### <picture><img src="./assets/icons/link-horizontal.svg" width="16" height="16" alt=""></picture> Connect with Me
 
 <p align="center">
-  <a href="https://github.com/trinhvietmyx?tab=repositories"><img alt="Xem các repository trên GitHub" src="https://img.shields.io/badge/GitHub-Repositories-245FAB?style=flat-square&amp;logo=github&amp;logoColor=white"></a>
-  <a href="https://github.com/trinhvietmyx/hand-tracking#demo-chuy%E1%BB%83n-%C4%91%E1%BB%99ng-ipn-hands"><img alt="Xem demo Hand Tracking" src="https://img.shields.io/badge/Hand_Tracking-Demo-007969?style=flat-square&amp;logo=mediapipe&amp;logoColor=white"></a>
+  <a href="https://github.com/trinhvietmyx?tab=repositories"><img alt="Browse my GitHub repositories" src="https://img.shields.io/badge/GitHub-Repositories-245FAB?style=flat-square&amp;logo=github&amp;logoColor=white"></a>
+  <a href="https://github.com/trinhvietmyx/hand-tracking#demo-chuy%E1%BB%83n-%C4%91%E1%BB%99ng-ipn-hands"><img alt="Watch the Hand Tracking demo" src="https://img.shields.io/badge/Hand_Tracking-Demo-007969?style=flat-square&amp;logo=mediapipe&amp;logoColor=white"></a>
 </p>
