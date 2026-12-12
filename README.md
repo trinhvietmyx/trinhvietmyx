@@ -10,7 +10,7 @@
 
 📚 Mình cũng lưu các bài thực hành về [lập trình mạng](https://github.com/trinhvietmyx/TH-Lap-Trinh-Mang) và [bảo mật thông tin](https://github.com/trinhvietmyx/TH-Bao-Mat-Thong-Tin-Nang-Cao) trên GitHub.
 
-<img align="right" width="34%" src="./assets/profile-desk.gif" alt="Ảnh động pixel art góc lập trình ban đêm với con trỏ nhấp nháy và sao lấp lánh">
+<img align="right" width="34%" src="./assets/profile-knight.gif" alt="Ảnh động pixel art hiệp sĩ nhỏ đang gõ máy tính giữa hầm ngục có đuốc sáng">
 
 ### 🛠️ Tech Stack
 
