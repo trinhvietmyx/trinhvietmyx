@@ -2,11 +2,9 @@
 
 ### 👨‍💻 About Me
 
-💻 Mình học lập trình qua các dự án có thể chạy thử. Mình đã làm [website bán bản vẽ mỹ nghệ](https://github.com/trinhvietmyx/Demo-Website-Ban-Ve-Noi-That) bằng **TypeScript và Next.js**, và [ứng dụng quản lý phòng gym](https://github.com/trinhvietmyx/QL-Phong-Gym) bằng **C# và SQL Server**.
+🍽️ Với [**Nhà hàng Ba Anh Em**](https://github.com/trinhvietmyx/ba-anh-em), mình xây hệ thống để khách đặt bàn và chọn món trước, còn nhân viên có thể xếp bàn và theo dõi phiếu bếp. Dự án dùng **React, Vite, FastAPI và PostgreSQL**.
 
-🖐️ Trong [Hand Tracking](https://github.com/trinhvietmyx/hand-tracking), mình dùng **Python, OpenCV và MediaPipe** để nhận diện cử chỉ tay qua webcam, rồi dùng các cử chỉ đó để chuyển slide và cuộn trang.
-
-📚 Trên GitHub, mình cũng ghi lại các bài thực hành [lập trình mạng](https://github.com/trinhvietmyx/TH-Lap-Trinh-Mang) và [bảo mật thông tin](https://github.com/trinhvietmyx/TH-Bao-Mat-Thong-Tin-Nang-Cao).
+🖐️ Trong [**Hand Tracking**](https://github.com/trinhvietmyx/hand-tracking), mình dùng **Python, OpenCV, MediaPipe và LSTM** để nhận diện cử chỉ tay qua webcam và biến chúng thành thao tác chuyển slide hoặc cuộn trang.
 
 <img align="right" width="34%" src="./assets/profile-portal.gif" alt="Ảnh động pixel art nhà thám hiểm mở cổng dịch chuyển xoáy sáng trong hầm ngục">
 
