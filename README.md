@@ -19,12 +19,14 @@
   <img alt="React" src="https://img.shields.io/badge/React-164E63?style=flat-square&amp;logo=react&amp;logoColor=67E8F9">
   <img alt="Next.js" src="https://img.shields.io/badge/Next.js-272D38?style=flat-square&amp;logo=nextdotjs&amp;logoColor=white">
   <img alt="Tailwind CSS" src="https://img.shields.io/badge/Tailwind_CSS-126779?style=flat-square&amp;logo=tailwindcss&amp;logoColor=white">
+  <br>
   <img alt="C#" src="https://img.shields.io/badge/C%23-673AB7?style=flat-square&amp;logo=dotnet&amp;logoColor=white">
   <img alt=".NET" src="https://img.shields.io/badge/.NET-512BD4?style=flat-square&amp;logo=dotnet&amp;logoColor=white">
   <img alt="SQL Server" src="https://img.shields.io/badge/SQL_Server-A82B37?style=flat-square">
   <img alt="SQLite" src="https://img.shields.io/badge/SQLite-155780?style=flat-square&amp;logo=sqlite&amp;logoColor=white">
   <img alt="Prisma" src="https://img.shields.io/badge/Prisma-2A475B?style=flat-square&amp;logo=prisma&amp;logoColor=white">
   <img alt="Python" src="https://img.shields.io/badge/Python-2C6390?style=flat-square&amp;logo=python&amp;logoColor=FFE16C">
+  <br>
   <img alt="OpenCV" src="https://img.shields.io/badge/OpenCV-5145B5?style=flat-square&amp;logo=opencv&amp;logoColor=white">
   <img alt="MediaPipe" src="https://img.shields.io/badge/MediaPipe-007969?style=flat-square&amp;logo=mediapipe&amp;logoColor=white">
   <img alt="PyTorch" src="https://img.shields.io/badge/PyTorch-AF3F2F?style=flat-square&amp;logo=pytorch&amp;logoColor=white">
