@@ -1,16 +1,49 @@
-## Hi there 👋
+## 👋 Chào bạn, mình là Trịnh Viết Mỹ
 
-<!--
-**trinhvietmyx/trinhvietmyx** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 👨‍💻 About Me
 
-Here are some ideas to get you started:
+🌐 Mình làm các dự án web với **TypeScript**, **React** và **Next.js**, trong đó có [website bán bản vẽ mỹ nghệ](https://github.com/trinhvietmyx/Demo-Website-Ban-Ve-Noi-That).
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🏋️ Mình xây [ứng dụng quản lý phòng gym](https://github.com/trinhvietmyx/QL-Phong-Gym) bằng **C#** và **SQL Server**.
+
+🖐️ Với [Hand Tracking](https://github.com/trinhvietmyx/hand-tracking), mình thử dùng cử chỉ tay qua webcam để chuyển slide và cuộn trang.
+
+📚 Mình cũng lưu các bài thực hành về [lập trình mạng](https://github.com/trinhvietmyx/TH-Lap-Trinh-Mang) và [bảo mật thông tin](https://github.com/trinhvietmyx/TH-Bao-Mat-Thong-Tin-Nang-Cao) trên GitHub.
+
+<img align="right" width="34%" src="./assets/profile-desk.png" alt="Minh họa pixel art góc lập trình với màn hình xanh và đèn bàn vào ban đêm">
+
+### 🛠️ Tech Stack
+
+<p>
+  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-245FAB?style=flat-square&amp;logo=typescript&amp;logoColor=white">
+  <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-EDCD29?style=flat-square&amp;logo=javascript&amp;logoColor=171717">
+  <img alt="HTML5" src="https://img.shields.io/badge/HTML5-B84423?style=flat-square&amp;logo=html5&amp;logoColor=white">
+  <img alt="CSS" src="https://img.shields.io/badge/CSS-4D58BA?style=flat-square&amp;logo=css&amp;logoColor=white">
+  <br>
+  <img alt="React" src="https://img.shields.io/badge/React-164E63?style=flat-square&amp;logo=react&amp;logoColor=67E8F9">
+  <img alt="Next.js" src="https://img.shields.io/badge/Next.js-272D38?style=flat-square&amp;logo=nextdotjs&amp;logoColor=white">
+  <img alt="Tailwind CSS" src="https://img.shields.io/badge/Tailwind_CSS-126779?style=flat-square&amp;logo=tailwindcss&amp;logoColor=white">
+  <br>
+  <img alt="C#" src="https://img.shields.io/badge/C%23-673AB7?style=flat-square&amp;logo=dotnet&amp;logoColor=white">
+  <img alt=".NET" src="https://img.shields.io/badge/.NET-512BD4?style=flat-square&amp;logo=dotnet&amp;logoColor=white">
+  <img alt="SQL Server" src="https://img.shields.io/badge/SQL_Server-A82B37?style=flat-square">
+  <img alt="SQLite" src="https://img.shields.io/badge/SQLite-155780?style=flat-square&amp;logo=sqlite&amp;logoColor=white">
+  <img alt="Prisma" src="https://img.shields.io/badge/Prisma-2A475B?style=flat-square&amp;logo=prisma&amp;logoColor=white">
+  <br>
+  <img alt="Python" src="https://img.shields.io/badge/Python-2C6390?style=flat-square&amp;logo=python&amp;logoColor=FFE16C">
+  <img alt="OpenCV" src="https://img.shields.io/badge/OpenCV-5145B5?style=flat-square&amp;logo=opencv&amp;logoColor=white">
+  <img alt="MediaPipe" src="https://img.shields.io/badge/MediaPipe-007969?style=flat-square&amp;logo=mediapipe&amp;logoColor=white">
+  <img alt="PyTorch" src="https://img.shields.io/badge/PyTorch-AF3F2F?style=flat-square&amp;logo=pytorch&amp;logoColor=white">
+  <br>
+  <img alt="Java" src="https://img.shields.io/badge/Java-A4462A?style=flat-square&amp;logo=openjdk&amp;logoColor=white">
+  <img alt="Git" src="https://img.shields.io/badge/Git-B4482D?style=flat-square&amp;logo=git&amp;logoColor=white">
+  <img alt="GitHub" src="https://img.shields.io/badge/GitHub-303742?style=flat-square&amp;logo=github&amp;logoColor=white">
+  <br clear="right">
+</p>
+
+### 🤝 Connect with Me
+
+<p align="center">
+  <a href="https://github.com/trinhvietmyx?tab=repositories"><img alt="Xem các repository trên GitHub" src="https://img.shields.io/badge/GitHub-Repositories-245FAB?style=flat-square&amp;logo=github&amp;logoColor=white"></a>
+  <a href="https://github.com/trinhvietmyx/hand-tracking#demo-chuy%E1%BB%83n-%C4%91%E1%BB%99ng-ipn-hands"><img alt="Xem demo Hand Tracking" src="https://img.shields.io/badge/Hand_Tracking-Demo-007969?style=flat-square&amp;logo=mediapipe&amp;logoColor=white"></a>
+</p>
