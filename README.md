@@ -8,7 +8,7 @@
 
 🌱 Mình cũng tìm hiểu **thị giác máy tính**, đặc biệt là cách nhận diện chuyển động và dùng cử chỉ để tương tác với phần mềm.
 
-<img align="right" width="34%" src="./assets/profile-portal.gif" alt="Ảnh động pixel art nhà thám hiểm mở cổng dịch chuyển xoáy sáng trong hầm ngục">
+<img align="right" width="34%" src="./assets/profile-quiet.gif" alt="GIF pixel art robot nhỏ ngồi gõ máy tính bên cửa sổ có trăng và sao">
 
 ### 🛠️ Tech Stack
 
