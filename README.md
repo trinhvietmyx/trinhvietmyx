@@ -2,15 +2,13 @@
 
 ### 👨‍💻 About Me
 
-🌐 Mình làm các dự án web với **TypeScript**, **React** và **Next.js**, trong đó có [website bán bản vẽ mỹ nghệ](https://github.com/trinhvietmyx/Demo-Website-Ban-Ve-Noi-That).
+💻 Mình học lập trình qua các dự án có thể chạy thử. Mình đã làm [website bán bản vẽ mỹ nghệ](https://github.com/trinhvietmyx/Demo-Website-Ban-Ve-Noi-That) bằng **TypeScript và Next.js**, và [ứng dụng quản lý phòng gym](https://github.com/trinhvietmyx/QL-Phong-Gym) bằng **C# và SQL Server**.
 
-🏋️ Mình xây [ứng dụng quản lý phòng gym](https://github.com/trinhvietmyx/QL-Phong-Gym) bằng **C#** và **SQL Server**.
+🖐️ Trong [Hand Tracking](https://github.com/trinhvietmyx/hand-tracking), mình dùng **Python, OpenCV và MediaPipe** để nhận diện cử chỉ tay qua webcam, rồi dùng các cử chỉ đó để chuyển slide và cuộn trang.
 
-🖐️ Với [Hand Tracking](https://github.com/trinhvietmyx/hand-tracking), mình thử dùng cử chỉ tay qua webcam để chuyển slide và cuộn trang.
+📚 Trên GitHub, mình cũng ghi lại các bài thực hành [lập trình mạng](https://github.com/trinhvietmyx/TH-Lap-Trinh-Mang) và [bảo mật thông tin](https://github.com/trinhvietmyx/TH-Bao-Mat-Thong-Tin-Nang-Cao).
 
-📚 Mình cũng lưu các bài thực hành về [lập trình mạng](https://github.com/trinhvietmyx/TH-Lap-Trinh-Mang) và [bảo mật thông tin](https://github.com/trinhvietmyx/TH-Bao-Mat-Thong-Tin-Nang-Cao) trên GitHub.
-
-<img align="right" width="34%" src="./assets/profile-knight.gif" alt="Ảnh động pixel art hiệp sĩ nhỏ đang gõ máy tính giữa hầm ngục có đuốc sáng">
+<img align="right" width="34%" src="./assets/profile-portal.gif" alt="Ảnh động pixel art nhà thám hiểm mở cổng dịch chuyển xoáy sáng trong hầm ngục">
 
 ### 🛠️ Tech Stack
 
