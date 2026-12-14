@@ -37,6 +37,6 @@ I'm also exploring webcam-based hand tracking as a way to control a computer wit
 ### <picture><img src="./assets/icons/link-horizontal.svg" width="16" height="16" alt=""></picture> Connect with Me
 
 <p align="center">
-  <a href="mailto:trnh.vt.my@gmail.com">Email</a> &middot;
-  Discord <code>.callmebenn</code>
+  <a href="mailto:trnh.vt.my@gmail.com"><img src="https://img.shields.io/badge/Email-C5221F?style=flat&amp;logo=gmail&amp;logoColor=white" alt="Email"></a>
+  <a href="https://discord.com/users/895101181909696593" title=".callmebenn on Discord"><img src="https://img.shields.io/badge/Discord-474FCF?style=flat&amp;logo=discord&amp;logoColor=white" alt="Discord"></a>
 </p>
